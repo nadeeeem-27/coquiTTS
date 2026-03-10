@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coqui TTS | Fast Speech Generation</title>
+    <!-- Modern font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>🐸 <span class="gradient-text">Coqui TTS</span></h1>
+            <p>Lightning-fast English Text-to-Speech Generation</p>
+        </header>
+
+        <main class="glass-panel">
+            <div class="input-group">
+                <label for="text-input">Enter text to synthesize</label>
+                <textarea id="text-input" placeholder="Type something brilliant here..." rows="4"></textarea>
+            </div>
+
+            <div class="controls">
+                <button id="speak-btn" class="primary-btn">
+                    <span class="btn-text">Generate Speech</span>
+                    <span class="loader hidden"></span>
+                </button>
+            </div>
+
+            <div class="audio-container hidden" id="audio-container">
+                <p class="success-message">🎉 Speech generated successfully!</p>
+                <audio id="audio-player" controls>
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+            <div id="error-message" class="error-message hidden"></div>
+        </main>
+        
+        <footer>
+            <p>Powered by <a href="https://github.com/coqui-ai/TTS" target="_blank">Coqui TTS</a></p>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
